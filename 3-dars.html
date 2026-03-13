@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Position Turlari</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    /* Static */
+    .static-box {
+      position: static;
+      background-color: #add8e6;
+      padding: 20px;
+      margin: 10px;
+    }
+
+    /* Relative */
+    .relative-box {
+      position: relative;
+      top: 10px;
+      left: 30px;
+      background-color: #90ee90;
+      padding: 20px;
+      margin: 10px;
+    }
+
+    /* Parent for absolute */
+    .parent {
+      position: relative;
+      height: 200px;
+      background-color: #f0f0f0;
+      margin: 10px;
+    }
+
+    /* Absolute */
+    .absolute-box {
+      position: absolute;
+      top: 20px;
+      left: 50px;
+      background-color: #ff7f50;
+      padding: 20px;
+    }
+
+    /* Fixed */
+    .fixed-box {
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      background-color: #ffd700;
+      padding: 15px;
+      z-index: 999;
+    }
+
+    /* Sticky */
+    .sticky-box {
+      position: sticky;
+      top: 0;
+      background-color: #ffc0cb;
+      padding: 20px;
+      margin: 10px 0;
+      z-index: 1;
+    }
+
+    /* Scrollable content */
+    .content {
+      height: 1500px;
+      background: linear-gradient(#ffffff, #dddddd);
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="static-box">1. Bu <strong>static</strong> position</div>
+
+  <div class="relative-box">2. Bu <strong>relative</strong> position</div>
+
+  <div class="parent">
+    <div class="absolute-box">3. Bu <strong>absolute</strong> position (parentga nisbatan)</div>
+  </div>
+
+  <div class="sticky-box">4. Bu <strong>sticky</strong> position (yuqoriga yopishadi scroll qilganda)</div>
+
+  <div class="content">
+    5. Scroll qilib sticky effektini ko‘ring. Fixed pastda doim turadi.
+  </div>
+
+  <div class="fixed-box">5. Bu <strong>fixed</strong> position (doim pastda)</div>
+
+</body>
+</html>
